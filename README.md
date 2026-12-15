@@ -6,8 +6,10 @@ Personal site: my projects, interests and profile links on a single minimal page
 
 ## What's on the page
 
-- **Projects:** each with its icon, a one-line summary, tech tags and site / source links
+- **Projects:** each with its icon, a one-line summary, tech tags and site (or play) / source links
   - [tez](https://eroberer.github.io/tez-notes/): fast, native, offline notes and kanban app (Rust, GPUI)
+  - [roketpin](https://eroberer.github.io/roketpin/): space-themed 3D pinball for mobile browsers (JavaScript, three.js)
+  - [ball vs wall](https://eroberer.github.io/ball-vs-wall/): watch-and-root math race game (JavaScript, Canvas, PWA)
   - [nikah yolunda](https://eroberer.github.io/nikah-yolunda/): wedding prep helper for couples in Istanbul (React, TypeScript)
 - **Interests**
 - **Links:** [GitHub](https://github.com/eroberer) · [LinkedIn](https://www.linkedin.com/in/eroberer/) · [Medium](https://medium.com/@eroberer) · [HackerRank](https://www.hackerrank.com/eroberer)
