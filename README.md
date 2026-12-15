@@ -8,7 +8,7 @@ Personal site: my projects, interests and profile links on a single minimal page
 
 - **Projects:** each with its icon, a one-line summary, tech tags and site / source links
   - [tez](https://eroberer.github.io/tez-notes/): fast, native, offline notes and kanban app (Rust, GPUI)
-  - [nikah yolunda](https://nikah-yolunda.vercel.app): wedding prep helper for couples in Istanbul (React, TypeScript)
+  - [nikah yolunda](https://eroberer.github.io/nikah-yolunda/): wedding prep helper for couples in Istanbul (React, TypeScript)
 - **Interests**
 - **Links:** [GitHub](https://github.com/eroberer) · [LinkedIn](https://www.linkedin.com/in/eroberer/) · [Medium](https://medium.com/@eroberer) · [HackerRank](https://www.hackerrank.com/eroberer)
 
