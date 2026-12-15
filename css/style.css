@@ -114,6 +114,10 @@ h2::after {
 }
 
 .project {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 1rem;
+    align-items: start;
     padding-bottom: 1.5rem;
     margin-bottom: 1.5rem;
     border-bottom: 1px solid var(--rule);
@@ -123,6 +127,19 @@ h2::after {
     border-bottom: 0;
     margin-bottom: 0;
     padding-bottom: 0;
+}
+
+.project-icon {
+    display: block;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 0 1px var(--rule);
+    margin-top: .15rem;
+}
+
+.project-body {
+    min-width: 0;
 }
 
 .project-head {
