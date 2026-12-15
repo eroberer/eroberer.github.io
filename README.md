@@ -1,20 +1,31 @@
 # eroberer.github.io
 
-Personal link hub: GitHub, LinkedIn, Medium and HackerRank profiles in one place.
+Personal site: my projects, interests and profile links on a single minimal page.
 
 🔗 **Live:** [eroberer.github.io](https://eroberer.github.io/)
 
-## Links
+## What's on the page
 
-- [GitHub](https://github.com/eroberer)
-- [LinkedIn](https://www.linkedin.com/in/eroberer/)
-- [Medium](https://medium.com/@eroberer)
-- [HackerRank](https://www.hackerrank.com/eroberer)
+- **Projects:** each with its icon, a one-line summary, tech tags and site / source links
+  - [tez](https://eroberer.github.io/tez-notes/): fast, native, offline notes and kanban app (Rust, GPUI)
+  - [nikah yolunda](https://nikah-yolunda.vercel.app): wedding prep helper for couples in Istanbul (React, TypeScript)
+- **Interests**
+- **Links:** [GitHub](https://github.com/eroberer) · [LinkedIn](https://www.linkedin.com/in/eroberer/) · [Medium](https://medium.com/@eroberer) · [HackerRank](https://www.hackerrank.com/eroberer)
 
-## Stack
+## Design
 
-A single static HTML page with plain CSS, served by GitHub Pages. No build step: edit `index.html` or `css/style.css` and push to publish.
+- Single column, text first: system sans-serif for body text, monospace for labels and links
+- Light and dark themes: follows the system setting by default; the button in the top-right corner switches between them and the choice is remembered in the browser
+- No frameworks, no build step, no third-party requests (no web fonts, no analytics)
 
-## Credits
+## Structure
 
-Base theme: [no-style-please](https://github.com/riggraz/no-style-please).
+```
+index.html        the page
+css/style.css     styles and light/dark color variables
+img/              project icons (40×40, shown with rounded corners)
+```
+
+## Adding a project
+
+Copy one `<article class="project">` block in `index.html`, change the name, tags, summary and links, and put its icon in `img/`. Push to `master` and GitHub Pages publishes it in a minute or two.
