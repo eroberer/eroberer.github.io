@@ -1,6 +1,6 @@
 # eroberer.github.io
 
-Personal link hub: GitHub, LinkedIn, Medium, Twitter and HackerRank profiles in one place.
+Personal link hub: GitHub, LinkedIn, Medium and HackerRank profiles in one place.
 
 🔗 **Live:** [eroberer.github.io](https://eroberer.github.io/)
 
@@ -9,7 +9,6 @@ Personal link hub: GitHub, LinkedIn, Medium, Twitter and HackerRank profiles in 
 - [GitHub](https://github.com/eroberer)
 - [LinkedIn](https://www.linkedin.com/in/eroberer/)
 - [Medium](https://medium.com/@eroberer)
-- [Twitter](https://twitter.com/erober3r)
 - [HackerRank](https://www.hackerrank.com/eroberer)
 
 ## Stack
