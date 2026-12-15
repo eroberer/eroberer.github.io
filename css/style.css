@@ -9,13 +9,27 @@
 }
 
 @media (prefers-color-scheme: dark) {
-    :root {
+    :root:not([data-theme="light"]) {
         --bg: #111214;
         --fg: #e8e8e8;
         --muted: #9a9a9a;
         --rule: #2a2b2e;
         --accent: #7aa7ff;
+        color-scheme: dark;
     }
+}
+
+:root[data-theme="dark"] {
+    --bg: #111214;
+    --fg: #e8e8e8;
+    --muted: #9a9a9a;
+    --rule: #2a2b2e;
+    --accent: #7aa7ff;
+    color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+    color-scheme: light;
 }
 
 * {
@@ -147,6 +161,52 @@ h3 {
     display: inline-block;
     margin-right: .35em;
     color: var(--muted);
+}
+
+.theme-toggle {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background: var(--bg);
+    color: var(--muted);
+    cursor: pointer;
+    transition: color .15s, border-color .15s;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+/* show the moon in light mode (click → dark), the sun in dark mode (click → light) */
+.theme-toggle .icon-sun {
+    display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+    display: block;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+    display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .theme-toggle .icon-sun {
+        display: block;
+    }
+
+    :root:not([data-theme="light"]) .theme-toggle .icon-moon {
+        display: none;
+    }
 }
 
 .interests {
